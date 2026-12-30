@@ -1,2 +1,2 @@
 # ionosphere_dynamics
-real time space weather sleuth
+real time space for weather sleuthing

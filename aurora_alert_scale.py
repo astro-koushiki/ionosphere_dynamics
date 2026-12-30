@@ -18,17 +18,17 @@ def pick_gscale(kp_index):
     kp = float(kp_index)
 
     if kp >= 9.0:
-        return "G5"
+        return "g5"
     elif kp >= 8.0:
-        return "G4"
+        return "g4"
     elif kp >= 7.0:
-        return "G3"
+        return "g3"
     elif kp >= 6.0:
-        return "G2"
+        return "g2"
     elif kp >= 5.0:
-        return "G1"
+        return "g1"
     else:
-        return "G0"
+        return "g0"
 
 
 def pick_flareclass(xray_flux):
@@ -68,17 +68,17 @@ def pick_rscale(xray_flux):
     flux = float(xray_flux)
 
     if flux >= 2e-3:
-        return "R5"
+        return "r5"
     elif flux >= 1e-3:
-        return "R4"
+        return "r4"
     elif flux >= 1e-4:
-        return "R3"
+        return "r3"
     elif flux >= 5e-5:
-        return "R2"
+        return "r2"
     elif flux >= 1e-5:
-        return "R1"
+        return "r1"
     else:
-        return "R0"
+        return "r0"
 
 
 def cultivate_data(raw_data):
