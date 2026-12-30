@@ -19,6 +19,7 @@ plt.legend(["Kp Index", "IMF Bz"])
 step = max(1, len(timestamps) // 10)
 plt.xticks(timestamps.iloc[::step], rotation=45, ha="right")
 plt.tight_layout()
+plt.savefig("kp_imf_bz_over_time.png", dpi=150)
 plt.show()
 
 
@@ -37,6 +38,7 @@ plt.legend(["G Scale", "R Scale"])
 step = max(1, len(timestamps) // 10)
 plt.xticks(timestamps.iloc[::step], rotation=45, ha="right")
 plt.tight_layout()
+plt.savefig("g_r_scale_over_time.png", dpi=150)
 plt.show()
 
 
@@ -54,6 +56,7 @@ plt.legend(["X-ray Flux"])
 step = max(1, len(timestamps) // 10)
 plt.xticks(timestamps.iloc[::step], rotation=45, ha="right")
 plt.tight_layout()
+plt.savefig("xray_flux_over_time.png", dpi=150)
 plt.show()
 
 
@@ -70,6 +73,7 @@ plt.legend(["flare label"])
 step = max(1, len(timestamps) // 10)
 plt.xticks(timestamps.iloc[::step], rotation=45, ha="right")
 plt.tight_layout()
+plt.savefig("flare_label_over_time.png", dpi=150)
 plt.show()
 
 
